@@ -1,0 +1,215 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JIAOTANG | 拍摄偏好表</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="hero-section">
+      <div class="hero-copy">
+        <p class="brand-mark">JIAOTANG</p>
+        <h1>拍摄偏好表</h1>
+        <p class="subtitle">焦糖摄影 · 拍摄需求偏好收集</p>
+        <p class="intro-text">为了让拍摄沟通更高效，请先填写你的拍摄偏好。填写完成后，页面会自动生成一份偏好表，方便摄影师提前了解你的需求。</p>
+      </div>
+    </section>
+
+    <form id="preferenceForm" class="form-layout">
+      <section class="form-card">
+        <div class="section-heading"><span class="step-number">01</span><div><h2>拍摄类型</h2><p>这次拍摄类型是？</p></div></div>
+        <div class="option-grid two-columns">
+          <label class="option-card"><input type="radio" name="shootType" value="Cos 类" checked><span>Cos 类</span></label>
+          <label class="option-card"><input type="radio" name="shootType" value="三次元类"><span>三次元类</span></label>
+        </div>
+        <p class="soft-note">Cos 类目前只接外景拍摄。三次元类自然光场景均可沟通。</p>
+      </section>
+
+      <section class="form-card">
+        <div class="section-heading"><span class="step-number">02</span><div><h2>拍摄人数</h2><p>这次拍摄人数是？</p></div></div>
+        <div class="option-grid three-columns">
+          <label class="option-card"><input type="radio" name="peopleType" value="单人" checked><span>单人</span></label>
+          <label class="option-card"><input type="radio" name="peopleType" value="双人"><span>双人</span></label>
+          <label class="option-card"><input type="radio" name="peopleType" value="多人"><span>多人</span></label>
+        </div>
+        <div id="groupDetailsWrap" class="conditional-field is-hidden">
+          <label for="groupDetails">请填写具体人数，以及人物关系或组合说明。</label>
+          <input id="groupDetails" name="groupDetails" type="text" placeholder="例如：3人闺蜜、5人毕业小组、多人 Cos 团片等">
+        </div>
+      </section>
+
+      <section id="cosSection" class="form-card conditional-section">
+        <div class="section-heading"><span class="step-number">03</span><div><h2>Cos 作品与角色</h2><p>你要出的作品和角色是？</p></div></div>
+        <textarea id="cosWork" name="cosWork" rows="4" placeholder="请填写作品名、角色名、CP/组合关系，如有特殊设定也可以写上。&#10;例如：《咒术回战》五条悟 / 原神双人 CP 外景"></textarea>
+      </section>
+
+      <section class="form-card">
+        <div class="section-heading"><span class="step-number">04</span><div><h2>策划方式</h2><p>你是否已有拍摄策划？</p></div></div>
+        <div class="option-grid planning-grid">
+          <label class="option-card"><input type="radio" name="planningType" value="我自己有完整策划" checked><span>我自己有完整策划</span></label>
+          <label class="option-card"><input type="radio" name="planningType" value="我有大致想法，需要摄影师帮忙细化"><span>我有大致想法，需要摄影师帮忙细化</span></label>
+          <label class="option-card"><input type="radio" name="planningType" value="希望摄影师提供简单策划"><span>希望摄影师提供简单策划</span></label>
+        </div>
+        <p class="soft-note">自带策划会更利于拍摄效果。摄影师可提供简单策划方向，但不提供复杂完整策划案。</p>
+      </section>
+
+      <section id="realLifeSection" class="form-card conditional-section is-hidden">
+        <div class="section-heading"><span class="step-number">05</span><div><h2>三次元风格偏好</h2><p>你更想拍哪种三次元风格？可多选。</p></div></div>
+        <div class="tag-grid">
+          <label class="tag-option"><input type="checkbox" name="realStyle" value="日系清透生活感"><span>日系清透生活感</span></label>
+          <label class="tag-option"><input type="checkbox" name="realStyle" value="意识流情绪片"><span>意识流情绪片</span></label>
+          <label class="tag-option"><input type="checkbox" name="realStyle" value="梦核 / 超现实氛围"><span>梦核 / 超现实氛围</span></label>
+          <label class="tag-option"><input type="checkbox" name="realStyle" value="县城文学 / 生活叙事感"><span>县城文学 / 生活叙事感</span></label>
+          <label class="tag-option"><input type="checkbox" name="realStyle" value="少数民族 / 地域文化风格"><span>少数民族 / 地域文化风格</span></label>
+          <label class="tag-option"><input type="checkbox" name="realStyle" value="毕业纪念 / 青春纪实"><span>毕业纪念 / 青春纪实</span></label>
+          <label class="tag-option"><input type="checkbox" name="realStyle" value="森系自然光"><span>森系自然光</span></label>
+          <label class="tag-option"><input type="checkbox" name="realStyle" value="复古胶片 / 港风"><span>复古胶片 / 港风</span></label>
+          <label class="tag-option"><input type="checkbox" name="realStyle" value="城市街拍"><span>城市街拍</span></label>
+          <label class="tag-option"><input type="checkbox" name="realStyle" value="暗调情绪片"><span>暗调情绪片</span></label>
+          <label class="tag-option"><input type="checkbox" name="realStyle" value="视觉系"><span>视觉系</span></label>
+          <label class="tag-option"><input type="checkbox" name="realStyle" value="极繁主义"><span>极繁主义</span></label>
+          <label class="tag-option"><input type="checkbox" name="realStyle" value="哥特风"><span>哥特风</span></label>
+          <label class="tag-option"><input type="checkbox" name="realStyle" value="亚文化 / 个性造型"><span>亚文化 / 个性造型</span></label>
+          <label class="tag-option"><input type="checkbox" name="realStyle" value="酷感时尚大片"><span>酷感时尚大片</span></label>
+          <label class="tag-option"><input type="checkbox" name="realStyle" value="朋友 / 闺蜜 / 情侣纪念"><span>朋友 / 闺蜜 / 情侣纪念</span></label>
+          <label class="tag-option"><input id="otherStyleCheck" type="checkbox" name="realStyle" value="其他"><span>其他</span></label>
+        </div>
+        <div id="otherStyleWrap" class="conditional-field is-hidden">
+          <label for="otherStyleText">请描述你想要的风格、氛围或参考图方向。</label>
+          <input id="otherStyleText" name="otherStyleText" type="text" placeholder="例如：更偏电影感、安静疏离、湿润雨天氛围等">
+        </div>
+      </section>
+
+      <section class="form-card">
+        <div class="section-heading"><span class="step-number">06</span><div><h2>参考图 / 灵感</h2><p>有没有参考图或灵感链接？</p></div></div>
+        <textarea id="inspiration" name="inspiration" rows="4" placeholder="可以粘贴小红书、微博、Pinterest、B站、图片链接，或简单描述你喜欢的感觉。"></textarea>
+      </section>
+
+      <section class="form-card">
+        <div class="section-heading"><span class="step-number">07</span><div><h2>其他注意事项</h2><p>还有什么需要摄影师提前知道的吗？</p></div></div>
+        <textarea id="notes" name="notes" rows="4" placeholder="比如不想拍的角度、介意的妆造、服装限制、体力情况、想避开的风格等。"></textarea>
+      </section>
+
+      <section class="form-card">
+        <div class="section-heading"><span class="step-number">08</span><div><h2>避雷事项 / 拍摄提醒</h2><p>是否有需要提前注意的服装、鞋子或行动限制？</p></div></div>
+        <p class="soft-note">如果需要拍摄大动作、鱼眼、低机位或动态感较强的画面，不建议穿超过 10cm 的厚底增高鞋，容易影响动作表现和安全性。成男、亚比等造型需要厚底鞋时可以沟通，但会根据拍摄动作和场景调整。</p>
+        <textarea id="shootingReminder" name="shootingReminder" rows="4" placeholder="例如：穿厚底鞋、不方便跑跳、服装行动受限、不能坐地、假发/头饰容易掉等。"></textarea>
+      </section>
+
+      <section class="form-card">
+        <div class="section-heading"><span class="step-number">09</span><div><h2>拍摄道具准备</h2><p>这次拍摄是否有自备道具？</p></div></div>
+        <div class="option-grid planning-grid">
+          <label class="option-card"><input type="radio" name="propPlan" value="我会自备全部道具" checked><span>我会自备全部道具</span></label>
+          <label class="option-card"><input type="radio" name="propPlan" value="我有部分道具，希望摄影师帮忙补充建议"><span>我有部分道具，希望摄影师帮忙补充建议</span></label>
+          <label class="option-card"><input type="radio" name="propPlan" value="我没有道具，希望摄影师看情况协助准备"><span>我没有道具，希望摄影师看情况协助准备</span></label>
+          <label class="option-card"><input type="radio" name="propPlan" value="暂时不需要道具"><span>暂时不需要道具</span></label>
+          <label class="option-card"><input type="radio" name="propPlan" value="还不确定"><span>还不确定</span></label>
+        </div>
+        <p class="soft-note">摄影师可根据实际情况协助准备部分简单道具。若需要额外购买、租赁或定制道具，可能需要客人自费准备或承担对应费用。</p>
+        <div class="conditional-field always-field">
+          <label for="propDetails">请填写你已有的道具，或希望拍摄中出现的道具。</label>
+          <textarea id="propDetails" name="propDetails" rows="4" placeholder="例如：花束、伞、玩偶、书、乐器、行李箱、刀剑、灯、面具等。"></textarea>
+        </div>
+      </section>
+
+      <section class="form-card">
+        <div class="section-heading"><span class="step-number">10</span><div><h2>镜头前状态</h2><p>你平时更接近哪种状态？</p></div></div>
+        <div class="option-grid three-columns">
+          <label class="option-card"><input type="radio" name="cameraState" value="比较活泼外放" checked><span>比较活泼外放</span></label>
+          <label class="option-card"><input type="radio" name="cameraState" value="比较安静内向"><span>比较安静内向</span></label>
+          <label class="option-card"><input type="radio" name="cameraState" value="慢热型，熟悉后会放开"><span>慢热型，熟悉后会放开</span></label>
+          <label class="option-card"><input type="radio" name="cameraState" value="镜头前容易紧张"><span>镜头前容易紧张</span></label>
+          <label class="option-card"><input type="radio" name="cameraState" value="比较会表现自己"><span>比较会表现自己</span></label>
+          <label class="option-card"><input type="radio" name="cameraState" value="不确定，希望摄影师引导"><span>不确定，希望摄影师引导</span></label>
+        </div>
+      </section>
+
+      <section class="form-card">
+        <div class="section-heading"><span class="step-number">11</span><div><h2>表情偏好</h2><p>你更喜欢照片里呈现哪种表情状态？可多选。</p></div></div>
+        <div class="tag-grid">
+          <label class="tag-option"><input type="checkbox" name="expressionPreference" value="大表情 / 活泼夸张"><span>大表情 / 活泼夸张</span></label>
+          <label class="tag-option"><input type="checkbox" name="expressionPreference" value="自然笑 / 生活感"><span>自然笑 / 生活感</span></label>
+          <label class="tag-option"><input type="checkbox" name="expressionPreference" value="面无表情 / 冷脸"><span>面无表情 / 冷脸</span></label>
+          <label class="tag-option"><input type="checkbox" name="expressionPreference" value="冷脸萌"><span>冷脸萌</span></label>
+          <label class="tag-option"><input type="checkbox" name="expressionPreference" value="厌世感"><span>厌世感</span></label>
+          <label class="tag-option"><input type="checkbox" name="expressionPreference" value="酷感 / 攻击性"><span>酷感 / 攻击性</span></label>
+          <label class="tag-option"><input type="checkbox" name="expressionPreference" value="温柔安静"><span>温柔安静</span></label>
+          <label class="tag-option"><input type="checkbox" name="expressionPreference" value="破碎感 / 情绪感"><span>破碎感 / 情绪感</span></label>
+          <label class="tag-option"><input type="checkbox" name="expressionPreference" value="都可以，听摄影师引导"><span>都可以，听摄影师引导</span></label>
+          <label class="tag-option"><input id="otherExpressionCheck" type="checkbox" name="expressionPreference" value="其他"><span>其他</span></label>
+        </div>
+        <div id="otherExpressionWrap" class="conditional-field is-hidden">
+          <label for="otherExpressionText">请描述你喜欢或不喜欢的表情状态。</label>
+          <input id="otherExpressionText" name="otherExpressionText" type="text" placeholder="例如：不喜欢太夸张、想要冷脸但不要凶等。">
+        </div>
+      </section>
+
+      <section class="form-card">
+        <div class="section-heading"><span class="step-number">12</span><div><h2>肢体与动作接受度</h2><p>你对摆动作的接受程度是？</p></div></div>
+        <div class="option-grid two-columns">
+          <label class="option-card"><input type="radio" name="movementComfort" value="肢体比较灵活，可以接受大动作" checked><span>肢体比较灵活，可以接受大动作</span></label>
+          <label class="option-card"><input type="radio" name="movementComfort" value="可以接受普通动作，但不太会自己摆"><span>可以接受普通动作，但不太会自己摆</span></label>
+          <label class="option-card"><input type="radio" name="movementComfort" value="肢体比较僵硬，需要摄影师多引导"><span>肢体比较僵硬，需要摄影师多引导</span></label>
+          <label class="option-card"><input type="radio" name="movementComfort" value="不太能蹲、跑、跳或做大幅度动作"><span>不太能蹲、跑、跳或做大幅度动作</span></label>
+          <label class="option-card"><input type="radio" name="movementComfort" value="希望以简单自然的姿势为主"><span>希望以简单自然的姿势为主</span></label>
+          <label class="option-card"><input type="radio" name="movementComfort" value="可以接受夸张动作 / 鱼眼 / 低机位 / 动态抓拍"><span>可以接受夸张动作 / 鱼眼 / 低机位 / 动态抓拍</span></label>
+        </div>
+        <div class="conditional-field always-field">
+          <label for="movementLimits">有没有不能做或不想做的动作？</label>
+          <textarea id="movementLimits" name="movementLimits" rows="4" placeholder="例如：不能蹲、不能跑跳、不想躺地、不想太夸张、不方便露腿等。"></textarea>
+        </div>
+      </section>
+
+      <section class="form-card">
+        <div class="section-heading"><span class="step-number">13</span><div><h2>约拍经验</h2><p>你之前约拍正片的次数大概是？</p></div></div>
+        <div class="option-grid three-columns">
+          <label class="option-card"><input type="radio" name="shootingExperience" value="第一次约拍" checked><span>第一次约拍</span></label>
+          <label class="option-card"><input type="radio" name="shootingExperience" value="约过 1-2 次"><span>约过 1-2 次</span></label>
+          <label class="option-card"><input type="radio" name="shootingExperience" value="约过 3-5 次"><span>约过 3-5 次</span></label>
+          <label class="option-card"><input type="radio" name="shootingExperience" value="约过很多次，比较熟悉流程"><span>约过很多次，比较熟悉流程</span></label>
+          <label class="option-card"><input type="radio" name="shootingExperience" value="拍过 Cos，但很少拍三次元"><span>拍过 Cos，但很少拍三次元</span></label>
+          <label class="option-card"><input type="radio" name="shootingExperience" value="拍过三次元，但很少拍 Cos"><span>拍过三次元，但很少拍 Cos</span></label>
+        </div>
+      </section>
+
+      <section class="form-card">
+        <div class="section-heading"><span class="step-number">14</span><div><h2>成片氛围偏好</h2><p>你更希望这组照片最终呈现什么感觉？可多选。</p></div></div>
+        <div class="tag-grid">
+          <label class="tag-option"><input type="checkbox" name="finalMood" value="内敛安静"><span>内敛安静</span></label>
+          <label class="tag-option"><input type="checkbox" name="finalMood" value="活力明亮"><span>活力明亮</span></label>
+          <label class="tag-option"><input type="checkbox" name="finalMood" value="帅气酷感"><span>帅气酷感</span></label>
+          <label class="tag-option"><input type="checkbox" name="finalMood" value="甜酷"><span>甜酷</span></label>
+          <label class="tag-option"><input type="checkbox" name="finalMood" value="温柔治愈"><span>温柔治愈</span></label>
+          <label class="tag-option"><input type="checkbox" name="finalMood" value="情绪感强"><span>情绪感强</span></label>
+          <label class="tag-option"><input type="checkbox" name="finalMood" value="故事感 / 电影感"><span>故事感 / 电影感</span></label>
+          <label class="tag-option"><input type="checkbox" name="finalMood" value="怪诞 / 超现实"><span>怪诞 / 超现实</span></label>
+          <label class="tag-option"><input type="checkbox" name="finalMood" value="破碎感"><span>破碎感</span></label>
+          <label class="tag-option"><input type="checkbox" name="finalMood" value="高级冷感"><span>高级冷感</span></label>
+          <label class="tag-option"><input type="checkbox" name="finalMood" value="自然生活感"><span>自然生活感</span></label>
+          <label class="tag-option"><input type="checkbox" name="finalMood" value="张力强 / 有攻击性"><span>张力强 / 有攻击性</span></label>
+          <label class="tag-option"><input id="otherMoodCheck" type="checkbox" name="finalMood" value="其他"><span>其他</span></label>
+        </div>
+        <div id="otherMoodWrap" class="conditional-field is-hidden">
+          <label for="otherMoodText">请描述你最想要的成片感觉。</label>
+          <input id="otherMoodText" name="otherMoodText" type="text" placeholder="例如：像电影截图、像青春纪念、像冷脸酷妹、像梦里的画面等。">
+        </div>
+      </section>
+
+      <section class="summary-card" aria-live="polite">
+        <div class="summary-header"><div><p class="summary-kicker">生成结果</p><p class="summary-guide">点击复制后，请将生成的偏好表发送给摄影师。</p></div></div>
+        <pre id="summaryOutput" class="summary-output">填写完成后，点击“生成偏好表”，这里会出现可复制的拍摄偏好内容。</pre>
+        <div class="button-row">
+          <button type="button" id="generateButton" class="primary-button">生成偏好表</button>
+          <button type="button" id="copyButton" class="secondary-button">复制偏好表</button>
+          <button type="button" id="resetButton" class="ghost-button">重置表单</button>
+        </div>
+        <p id="copyMessage" class="copy-message" role="status"></p>
+      </section>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
